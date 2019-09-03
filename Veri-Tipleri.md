@@ -30,6 +30,10 @@ Array veri tipini adından da anlaşılacağı üzere değer dizileriyle çalı�
 
 `var anotherList: any[] = ['Typescript', 1, 'Angular', 2];`
 
+let sayilar: array<number> = [1,2,3]  // jenerik tip te array olusturabiliyoruz.
+
+let sayilar: array<Customer> = [{name:"Hakan"},{name:"Gungor"}]  // musteri tipinde array olusturdum.
+
 ## Enum Veri Tipi
 
 Enum birbiriyle alakalı verileri güzel bir şekide gruplamamıza imkan sağlayan bir veri tipi. 
