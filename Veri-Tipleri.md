@@ -1,3 +1,5 @@
+Typescript te bir değişkene veri tipini atarken ikinokta (:) operatorunu kullanırız.
+
 ## Boolean Veri Tipi
 
 Bildiğiniz gibi belli veri tiplerinin (string, number, vs) alacağı değerlerde belli sınırlar olmuyor. O tiplerin aksine boolean veri tipi sadece 2 farklı değer alabiliyor. true ve false. Görevi genelde ifadenin doğru olup olmadığını belirlemek oluyor.
