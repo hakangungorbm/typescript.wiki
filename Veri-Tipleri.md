@@ -30,9 +30,11 @@ Array veri tipini adından da anlaşılacağı üzere değer dizileriyle çalı�
 
 `var anotherList: any[] = ['Typescript', 1, 'Angular', 2];`
 
-`let sayilar: array<number> = [1,2,3]  // jenerik tip te array olusturabiliyoruz.`
+`let sayilar : array<number> = [1,2,3]  // jenerik tip te array olusturabiliyoruz.`
 
-`let sayilar: array<Customer> = [{name:"Hakan"},{name:"Gungor"}]  // musteri tipinde array olusturdum.`
+`let sayilar2 : array<Customer> = [{name:"Hakan"},{name:"Gungor"}]  // musteri tipinde array olusturdum.`
+
+let sayilar3 : [integer, string] = [1,"Hakan"] // tuple yaparak 2 tip veriden olusan bir dizi olusturabiliriz.
 
 ## Enum Veri Tipi
 
