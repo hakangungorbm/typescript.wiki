@@ -51,11 +51,11 @@ Kullanim Sekli:
     `public class Ogrenci extends Ogrenci_Sinifi {`
 
         `public String getAd() {`
-            `return "Burak";`
+            `return "Hakan";`
         `}`
 
         `public String getSoyad() {`
-            `return "Kutbay";`
+            `return "Gungor";`
         `}`
 
         `public int getNumara() {`
