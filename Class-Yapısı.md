@@ -70,4 +70,65 @@ Class anahtar kelimesiyle bir sınıf yaratarak devam edelim.
 
 `terslikvar.following = 155;`
 
+## Constructor
 
+Constructor adında anlaşılacağı üzere nesne inşasında işimizi kolaylaştırıyor.** Constructor ile oluşturulacak yeni nesnelerin** tanımladığımız satırları teke düşürebilir.
+
+Örneğin nesnemize bir constructor ekleyelim;
+
+
+`class SteemItUser {`
+
+    `name: string;`
+
+    `repLevel: number;`
+
+    `follower: number;`
+
+    `following: number;`
+
+
+    `constructor(name: string, repLevel: number) {`
+
+        `this.name = name;`
+
+        `this.repLevel = repLevel;`
+
+    `}`
+`}`
+
+
+Constructor aracılığıyla artık **SteemItUser **sınıfından türeteceğimiz nesnelerin tanımlama aşamasında **name** ve **repLevel** property’lerinin zorunlu olarak bildirilmesi gerektiğini söyledik.
+
+Constructor içindeki yazdığımız eşitliklerden **this.name** ve **this.repLevel** tarafı sınıf içerisinde yazdığımız property’leri belirtirken, **eşitliğin sağ tarafındakiler** constructor fonsiyonunun parametlerini belirtiyor.
+
+Sınıfımızdan tekrar, bu sefer iki kullanıcı üretelim ve birer çıktı fonksiyonu yazıp değerleri görelim;
+
+`class SteemItUser {`
+
+    `name: string;`
+
+    `repLevel: number;`
+
+    `follower: number;`
+
+    `following: number;`
+
+
+    `constructor(name: string, repLevel: number) {`
+
+        `this.name = name;`
+
+        `this.repLevel = repLevel;`
+
+    `}`
+`}`
+
+`let scaevola = new SteemItUser("Mustafa Balcı", 49)`
+
+`console.log(scaevola.name)`
+
+
+`let terslikvar = new SteemItUser("Mücahit Ahmet Ok", 38)`
+
+`console.log(terslikvar.repLevel)`
