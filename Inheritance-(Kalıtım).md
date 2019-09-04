@@ -1,6 +1,37 @@
-OOP programlamada inheritance (miras) kavramıyla ty
+OOP programlamada inheritance (miras) kavramı vardir. Typescript tede kullanabiliriz. 
 
-Nesnelerin ortak özellikleri tekrarlanmadan 
+Kalitim "extends" anahtar kelimesiyle yapilir. Ornek:
+
+`class Kisi {`
+    `kaydet () {`
+        `console.log("Kisi Kaydedildi");`
+    `}`
+`}`
+
+`//Musteriyi Kisiden miras aldik`
+`class Musteri extends Kisi {`
+    `satisyap () {`
+        `console.log("Satis Yapildi");`
+    `}`
+
+`}`
+
+`class Personel extends Kisi {`
+    `maasOdendi () {`
+        `console.log("Maas Odendi");`
+    `}`
+
+`}`
+
+`//Musteri olusturuyorum`
+
+`let musteri = new Musteri();`
+`musteri.kaydet();  // Kisi sinifinda olmasina ragmen Musteri sinifinin obje sinde kullanabiliyorum.`
+`musteri.satisyap();`
+
+
+
+Daha Detayli bir ornek:
 
 
 `class Polygon {`
