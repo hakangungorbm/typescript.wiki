@@ -28,3 +28,41 @@ Kullanim Sekli:
 `{`
    
 `}`
+
+Örnek
+Öğrenci’nin özelliklerini belirten bir örnek. Her öğrencinin farklı özelliklerin bulunduğu bir Soyut sınıftır. Ad, Soyad ve Numara bilgileri Öğrenci sınfının bir özelliğidir ve bu özellikler sadece Öğrenci sınıfından türetilir.
+
+`public abstract class Ogrenci_Sinifi {`
+
+    `private String ad;`
+    `private String soyad;`
+    `private int numara;`
+
+    `public abstract String getAd();`
+
+    `public abstract String getSoyad();`
+
+    `public int getNumara() {`
+        `return this.numara;`
+    `}`
+
+
+
+    `public class Ogrenci extends Ogrenci_Sinifi {`
+
+        `public String getAd() {`
+            `return "Burak";`
+        `}`
+
+        `public String getSoyad() {`
+            `return "Kutbay";`
+        `}`
+
+        `public int getNumara() {`
+            `System.out.println(super.getNumara());`
+            `return super.getNumara();`
+        `}`
+    `}`
+
+
+`}`
