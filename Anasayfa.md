@@ -2,6 +2,19 @@ Typescript Microsoft tarafından üretilmiş Apache 2.0 Lisansı altında yayın
 
 Typescript javascriptin süperset’i olarak tanımlanır. Bu da javascript’in tüm özelliklerine ek olarak, kullanışlı özelliklerin eklendiği anlamına gelir. Kendi dilini javascript kodlarına çevirir. Javascript olduğu için hemen hemen her makinede çalışabilir.
 
+TS sayesinde değişkenlere, parametrelere ve fonksiyonlara tip atanabilmektedir. Bu opsiyonel olmakla beraber,projede bugları önlemekte ve gelecekte sorunların yaşanması durumlarını engellemektedir. Ayrıca kod daha okunaklı olmaktadır.
+Kullanılabilecek tipler;
+* String
+* Number
+* Boolean
+* Array
+* Any
+* Void
+* Null
+* Tuple
+* Enum
+* Generics
+
 Typescriptin javascript ile yakın ilişkisinden dolayı javascript ile yazılmış sayısız kütüphane ile çalışabilinir.
 Angular,Ember, Backbone, Durandal, jQuery, Knockout, Modernizr, PhoneGap, Prorotype, Raphael, Underscore...
 
@@ -19,6 +32,8 @@ Javascript ile karşılaşılan genel problemler aşağıdaki gibidir:
 
 ## Management of Modules
 
+Diğer dosyalar ve komponentler import edilebilir
+
 Javascriptle çalışırken karşımıza gelen muhtemel problemler aşağıdaki gibi olabilir
 
 * web sayfasına scripti eklemeyi unutmak
@@ -30,6 +45,16 @@ Bununla birlikte javascript dosyalarını minimize(minify) etmek için aşağıd
 * scriptleri birleştirirken yanlış sırada birleştirme
 * tek satırlık yorumları çözümleyemeyen tool’lar
 * birleştirilmiş ve minimize edilmiş kodları debug etme
+
+## Tooling
+
+Typescript’in getirdiği:
+
+* intellisense (Otomatik kod tamamlama ve kod yardimcisi)
+* navigation (tarayicinin bircok ozelligini kullanma)
+* refactoring (kodun işlevselliğini değiştirmeden, kodun kalitesinin artırılması süreci)
+
+gibi özellikler de öne çıkmasında yardımcıdır. Büyük projeler için dizayn edilen Typescript bu toollar ile işleri kolaylaştırır.
 
 ## Scope
 
