@@ -3,71 +3,71 @@ OOP programlamada inheritance (miras) kavramıyla ty
 Nesnelerin ortak özellikleri tekrarlanmadan 
 
 
-class Polygon {
+`class Polygon {`
 
- height: number;
+ `height: number;`
 
-      constructor(height: number) {
+      `constructor(height: number) {`
 
-       this.height = height;
+       `this.height = height;`
 
-      }
+      `}`
 
-     computeArea(): number {
+     `computeArea(): number {`
 
-       return 0;
+       `return 0;`
 
-      }
+      `}`
 
-}
+`}`
 
 
-class Triangle extends Polygon {
+`class Triangle extends Polygon {`
 
- base: number;
+ `base: number;`
 
-       constructor(height: number, base: number) {
+       `constructor(height: number, base: number) {`
 
-           super(height);//bu metot çağrılmak zorundadır aksi halde hata verecektir.
+           `super(height);//bu metot çağrılmak zorundadır aksi halde hata verecektir.`
 
-           this.base = base;
+           `this.base = base;`
 
-       }
+       `}`
  
-    computeArea() {
+    `computeArea() {`
 
-       return 5 * this.base * this.height;
+       `return 5 * this.base * this.height;`
 
-     }
-}
-
-
-class Rectangle extends Polygon {
-
- width: number;
-
-           constructor(height: number, width: number) {
-
-           super(height);
-
-           this.width = width;
-
-          }
+     `}`
+`}`
 
 
-     computeArea() {
+`class Rectangle extends Polygon {`
 
-           return this.height * this.width;
+ `width: number;`
 
-       }
-}
+           `constructor(height: number, width: number) {`
+
+           `super(height);`
+
+           `this.width = width;`
+
+          `}`
+
+
+     `computeArea() {`
+
+           `return this.height * this.width;`
+
+       `}`
+`}`
 
 
 
-class Square extends Rectangle {
-               constructor(lenght: number) {
+`class Square extends Rectangle {`
+               `constructor(lenght: number) {`
 
-                     super(length, length);
+                     `super(length, length);`
 
-               }
-}
+               `}`
+`}`
