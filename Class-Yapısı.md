@@ -55,6 +55,9 @@ Class anahtar kelimesiyle bir sınıf yaratarak devam edelim.
 `scaevola.following = 110;`
 
 
+-------------------------------- (Ikıncı obje)
+
+
 `let terslikvar = new SteemItUser;`
 
 `terslikvar.name = "Mücahit Ahmet Ok";`
