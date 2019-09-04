@@ -50,9 +50,9 @@ Bununla birlikte javascript dosyalarını minimize(minify) etmek için aşağıd
 
 Typescript’in getirdiği:
 
-* intellisense (Otomatik kod tamamlama ve kod yardimcisi)
-* navigation (tarayicinin bircok ozelligini kullanma)
-* refactoring (kodun işlevselliğini değiştirmeden, kodun kalitesinin artırılması süreci)
+* **intellisense** (Otomatik kod tamamlama ve kod yardimcisi)
+* **navigation** (tarayicinin bircok ozelligini kullanma)
+* **refactoring** (kodun işlevselliğini değiştirmeden, kodun kalitesinin artırılması süreci)
 
 gibi özellikler de öne çıkmasında yardımcıdır. Büyük projeler için dizayn edilen Typescript bu toollar ile işleri kolaylaştırır.
 
