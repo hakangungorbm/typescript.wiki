@@ -46,6 +46,7 @@ Class anahtar kelimesiyle bir sınıf yaratarak devam edelim.
 
 `let scaevola = new SteemItUser;`
 
+
 `scaevola.name = "Mustafa Balcı";`
 
 `scaevola.repLevel = 49;`
@@ -59,6 +60,7 @@ Class anahtar kelimesiyle bir sınıf yaratarak devam edelim.
 
 
 `let terslikvar = new SteemItUser;`
+
 
 `terslikvar.name = "Mücahit Ahmet Ok";`
 
