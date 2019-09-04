@@ -1,6 +1,12 @@
 Access Modifiers (Erişim belirteçleri) property ve metotlar için kullanılır. Amaç class’ın içerisindeki görünürlüklerini değiştirmektir. **Default olarak metotlar ve property’ler public‘dir.** Constructor’da tanımlanan parametre
 public olarak tanımlandığından ilgili parametre de public olacaktır.
 
+Private: Private sadece tanımlandığı sınıf ve o sınıftan türetilen objeler üzerinden erişilebilir. Kalıtımla üretilen sınıflardan da erişilemez.
+
+Protected: Hem kendi tanımlandığı sınıf içinden hemde kalıtımla üretilen sınıflar içinden erişilebilir.
+
+Public: Heryerden erişebilir.
+
 class Playlist {
 
        private songs: Song[] = [];
