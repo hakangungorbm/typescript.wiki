@@ -1,4 +1,4 @@
-Abstract Class, yani soyut sınıflardır. Soyut Sınıfların ortak özelliklerini kullanabilmekteyiz. Soyut Sınıflar kendisinden türeyen sınıflardır.
+Abstract Class, yani soyut sınıflardır. Tek başlarına bir anlam ifade etmezler. Ancak miras yoluyla üretilen sınıflarda bir işe yararlar. Soyut Sınıfların ortak özelliklerini kullanabilmekteyiz. Soyut Sınıflar kendisinden türeyen sınıflardır.
 
 Soyut sınıflardan nesne oluşturulamaz.
 
@@ -66,3 +66,58 @@ Kullanim Sekli:
 
 
 `}`
+
+## Baska Bir Ornek:
+
+`abstract class KrediBase {`
+
+    `constructor() {`
+
+    `}`
+
+    `kaydet():void {                 //Bu mehtod heryerde ortak.`
+        `console.log("Kaydedildi");    `
+    `}`
+
+    `// Hatali`
+    `//hesapla():void;    `
+
+    `//Duzgun`
+    `abstract hesapla():void;  // Bu heryerde ortak degil. O yuzden abstrac yapiyorum.`
+
+`}`
+
+`class TuketiciKredisi extends KrediBase {`
+    `constructor() {`
+        `super();     // Parametresiz constructor larda "super" methodu olmasi sart`
+    `}`
+
+    `hesapla():void {`
+        `console.log("Tuketici kredisi hesaplandi");`
+    `}`
+`}`
+
+`class KonutKredisi extends KrediBase {`
+    `constructor() {`
+        `super();    `
+    `}`
+
+    `hesapla():void {`
+        `console.log("Konut kredisi hesaplandi");`
+    `}`
+`}`
+
+`let tuketiciKredisi = new TuketiciKredisi();`
+
+`tuketiciKredisi.hesapla();`
+`tuketiciKredisi.kaydet();`
+
+`let konutKredisi = new KonutKredisi();`
+`konutKredisi.hesapla();`
+`konutKredisi.kaydet();`
+
+
+`let kredi:KrediBase;`
+
+`kredi = new TuketiciKredisi();`
+`kredi = new KonutKredisi();`
