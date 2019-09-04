@@ -1,6 +1,6 @@
 İlk olarak NPM üzerinden Typescript compilerını kurmamız gerekiyor. Aşağıdaki **commandi ** kullanarak Typescript compilerını bilgisayarımıza yükleyebiliriz.
 
-npm install -g typescript
+`npm install -g typescript`
 
 yukarıdaki **-g parametresi** Typescript'i global olarak bilgisayarımıza kurmamızı sağlıyor. Typescript compilerını bu şekilde bilgisayarımıza kurduktan sonra alternatif geliştirme araçlarını artık kullanabiliriz.
 
