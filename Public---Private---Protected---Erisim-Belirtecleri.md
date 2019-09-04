@@ -22,16 +22,16 @@ class Playlist {
 }
 
 // Creating a new instance
-var playlist = new Playlist('My Playlist');
+`var playlist = new Playlist('My Playlist');`
 
 // Accessing a public instance property
-var name = playlist.name;
+`var name = playlist.name;`
 
 // Calling a public instance method
-playlist.addSong(new Song('Therapy?', 'Crooked Timber'));
+`playlist.addSong(new Song('Therapy?', 'Crooked Timber'));`
 
 // Accessing a public static property
-var maxSongs = Playlist.maxSongCount;
+`var maxSongs = Playlist.maxSongCount;`
 
 Burada dikkat edileceği gibi metotlar functionlar gibi tanımlanmıştır, yani **function keyword’u** eksiktir.
 
