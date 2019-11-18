@@ -30,6 +30,6 @@ Bu kod Nodemon aracını aktifleştirmeyecektir. Dolayısıyla aşağıdaki kod 
 
 eskiden `node test.js`   satırıyla yaptıgımız işi
 
-`nodemon test.js` diyerek otomatik olarak **watch **edebiliriz. Her seferinde **node test.js ** komutunu çalıştırmamıza gerek kalmaz.
+`nodemon test.js` diyerek otomatik olarak **watch **edebiliriz. Her seferinde **node test.js** komutunu çalıştırmamıza gerek kalmaz.
 
 İşte bu şekilde sunucudaki tüm değişiklikler Nodemon aracı tarafından takip edilecek ve gerektiği taktirde sunucu resetlenip yenilikleri hali hazırda yayına sunulacaktır.
